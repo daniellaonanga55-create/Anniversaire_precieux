@@ -1,0 +1,47 @@
+<!DOCTYPE html> <!-- dit au navigateur que c'est une page HTML -->
+<html lang="fr"> <!-- début de la page, en français -->
+<head> <!-- partie avec les infos de la page -->
+  <meta charset="UTF-8"> <!-- permet d'écrire les accents et les emojis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- page bien adaptée au téléphone -->
+  <title>Joyeux anniversaire 🎊</title> <!-- titre dans l'onglet du navigateur -->
+  <link rel="stylesheet" href="style.css"> <!-- relie le fichier de style -->
+</head> <!-- fin des infos de la page -->
+<body> <!-- début de ce qu'on voit à l'écran -->
+
+  <audio id="musique" src="musique.mp3" loop></audio> <!-- la musique, elle se répète en boucle -->
+
+  <h1>Une enveloppe pour toi 💌</h1> <!-- le grand titre -->
+
+  <div class="enveloppe" id="enveloppe"> <!-- la boîte de l'enveloppe, on clique dessus -->
+    <div class="petite-lettre"></div> <!-- la feuille blanche qui sort de l'enveloppe -->
+    <div class="devant"></div> <!-- le devant de l'enveloppe -->
+    <div class="rabat"></div> <!-- le rabat du haut qui s'ouvre -->
+  </div> <!-- fin de l'enveloppe -->
+
+  <p id="indice">Clique sur l'enveloppe pour l'ouvrir 👆</p> <!-- petite phrase sous l'enveloppe -->
+
+  <div class="carte" id="carte"> <!-- le fond sombre qui affiche le mot -->
+    <div class="papier"> <!-- la feuille avec le texte -->
+      <h2>Joyeux anniversaire 🎊</h2> <!-- titre du mot -->
+
+      <p>Hey Bae,</p> <!-- début du mot -->
+      <p>Aujourd'hui, c'est un jour assez particulier, un jour particulier pour cet homme qui m'a conquise, cet homme qui a insisté pendant des années rien que pour me conquérir, de dire que je t'aime 🫶 mais c'est trop simple, donc j'utilise ce en quoi je sais m'y faire pour te souhaiter joyeux anniversaire 🎊.</p> <!-- paragraphe 1 -->
+      <p>Des soins, j'en ai trop pour toi, que les citer serait infini ♾️. Mais mon souhait le plus mignon est que cette façon que tu as de me regarder ne puisse pas disparaître. Que la passion continue entre nous. Cet homme que je vois évoluer et qui, malgré les difficultés, ne cesse d'y croire. Que ta détermination te guide vers les sommets.</p> <!-- paragraphe 2 -->
+      <p>Je t'aime 🫶 malgré tout, malgré que parfois tu sois maladroit et que tu ne saches pas t'y prendre, malgré la distance. Je garde nos précieux souvenirs en tête dans l'espoir d'en revivre d'autres. Si le temps nous a réunis après plus de 4 ans séparés, c'est qu'il nous réunira encore.</p> <!-- paragraphe 3 -->
+      <p>Je sais qu'un jour je serai fière de ce que tu accompliras. J'aime trop te voir évoluer et grandir, te voir devenir un homme me rend trop heureuse, mon mignon chéri, le dernier de sa mère.</p> <!-- paragraphe 4 -->
+      <p>Je t'aime 🫶 joyeux anniversaire encore 🎊🙌 Vie longue, prospérité et richesse, l'enfant de ma belle-mère.</p> <!-- paragraphe 5 -->
+
+      <button id="voirVideos">Voir nos souvenirs 🎬</button> <!-- bouton pour lancer les vidéos -->
+
+      <div class="zone-video" id="zoneVideo"> <!-- la zone qui contient les vidéos, cachée au départ -->
+        <video id="lecteur" muted playsinline></video> <!-- le lecteur vidéo, sans son pour laisser la chanson -->
+        <p id="compteur"></p> <!-- le petit texte "Souvenir 1 sur 4" -->
+      </div> <!-- fin de la zone vidéo -->
+
+      <button id="fermer">Fermer 💌</button> <!-- bouton pour fermer le mot -->
+    </div> <!-- fin de la feuille -->
+  </div> <!-- fin du fond sombre -->
+
+  <script src="script.js"></script> <!-- relie le fichier JavaScript -->
+</body> <!-- fin de ce qu'on voit -->
+</html> <!-- fin de la page -->
